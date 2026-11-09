@@ -1,7 +1,5 @@
 # Paint Application — Java & JavaFX
-
-**Course:** CSC207 – Software Design  
-**Institution:** University of Toronto  
+ 
 **Project Type:** Collaborative Software Engineering Project  
 **Technologies:** Java, JavaFX, Maven, Git, JUnit
 
